@@ -40,7 +40,7 @@ fi
 right_state=$(get_tmux_option "@tmux-dotbar-right" false)
 status_right=$("$right_state" && get_tmux_option "@tmux-dotbar-status-right" "#[bg=$bg,fg=$fg_session] %H:%M #[bg=$bg,fg=${fg_session}]")
 
-base_window_format=$(get_tmux_option "@tmux-dotbar-window-status-format" ' #W ')
+base_window_format=$(get_tmux_option "@tmux-dotbar-window-status-format" ' #I #W ')
 
 ssh_enabled=$(get_tmux_option "@tmux-dotbar-ssh-enabled" true)
 
